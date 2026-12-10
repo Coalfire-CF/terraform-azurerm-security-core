@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.0.1](https://github.com/Coalfire-CF/terraform-azurerm-security-core/compare/v3.0.0...v3.0.1) (2026-12-08)
+
+
+### Miscellaneous
+
+* **deps:** bump the org-actions group across 1 directory with 7 updates ([#232](https://github.com/Coalfire-CF/terraform-azurerm-security-core/issues/232)) ([1680881](https://github.com/Coalfire-CF/terraform-azurerm-security-core/commit/16808819dfcc5bdb0df11e5c842a2627d22b2bd4))
+* **deps:** bump the org-actions group with 7 updates ([#233](https://github.com/Coalfire-CF/terraform-azurerm-security-core/issues/233)) ([c8d2a66](https://github.com/Coalfire-CF/terraform-azurerm-security-core/commit/c8d2a66b0a98d61f23396cd8918f82fa601a308c))
+
+
+### Documentation
+
+* wrap Markdown lines at 120 characters (Coalfire-CF/Actions[#375](https://github.com/Coalfire-CF/terraform-azurerm-security-core/issues/375)) ([#228](https://github.com/Coalfire-CF/terraform-azurerm-security-core/issues/228)) ([05a3efe](https://github.com/Coalfire-CF/terraform-azurerm-security-core/commit/05a3efe60fbb5b0b1fa99b8c7019885aa04f6d29))
+
 ## [3.0.0](https://github.com/Coalfire-CF/terraform-azurerm-security-core/compare/v2.0.0...v3.0.0) (2026-10-22)
 
 
