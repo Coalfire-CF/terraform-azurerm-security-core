@@ -23,7 +23,7 @@ resource "azurerm_log_analytics_workspace" "core_la" {
 module "diag_law" {
   count = var.create_log_analytics ? 1 : 0
 
-  source                = "git::https://github.com/Coalfire-CF/terraform-azurerm-diagnostics?ref=v3.0.0"
+  source                = "git::https://github.com/Coalfire-CF/terraform-azurerm-diagnostics?ref=v3.0.1"
   diag_log_analytics_id = azurerm_log_analytics_workspace.core_la[0].id
   resource_id           = azurerm_log_analytics_workspace.core_la[0].id
   resource_type         = "law"
@@ -34,7 +34,7 @@ module "diag_law" {
 # Query and alert storage linked to the workspace. Created only when this module creates the workspace.
 # storage-account v3 owns the container, the diagnostic setting and the optional CMK key.
 module "law_queries_sa" {
-  source = "git::https://github.com/Coalfire-CF/terraform-azurerm-storage-account?ref=v3.0.0"
+  source = "git::https://github.com/Coalfire-CF/terraform-azurerm-storage-account?ref=v3.0.1"
 
   count = local.create_law_queries_storage ? 1 : 0
 

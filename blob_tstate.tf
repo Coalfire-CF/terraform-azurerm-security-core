@@ -1,6 +1,6 @@
 # Terraform state storage. storage-account v3 owns the container, the diagnostic setting and the optional CMK key.
 module "tfstate_sa" {
-  source = "git::https://github.com/Coalfire-CF/terraform-azurerm-storage-account?ref=v3.0.0"
+  source = "git::https://github.com/Coalfire-CF/terraform-azurerm-storage-account?ref=v3.0.1"
 
   count = var.create_tfstate_storage ? 1 : 0
 
